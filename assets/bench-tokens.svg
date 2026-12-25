@@ -1,56 +1,95 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 320" width="860" height="320" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
-  <defs>
-    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#161b22"/>
-    </linearGradient>
-    <linearGradient id="barSave" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#10b981"/>
-      <stop offset="100%" stop-color="#34d399"/>
-    </linearGradient>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340">
+  <rect width="920" height="340" fill="#09090b"/>
+  <rect x="0.5" y="0.5" width="919" height="339" fill="none" stroke="#27272a" stroke-width="1"/>
 
-  <rect width="860" height="320" rx="14" fill="url(#bg2)" stroke="#30363d" stroke-width="1"/>
-  <rect x="0" y="0" width="860" height="4" rx="2" fill="url(#barSave)"/>
+  <!-- Editorial Header -->
+  <text x="36" y="40" fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="2">FASTFS / TOKEN BUDGET</text>
+  <text x="36" y="74" fill="#fafafa" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="28" font-weight="800" letter-spacing="-0.8">Less schema. More signal.</text>
+  <text x="884" y="64" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="end">0 B overhead on normal calls</text>
 
-  <!-- Header -->
-  <text x="32" y="40" fill="#f0f6fc" font-size="20" font-weight="700">fastfs Token &amp; Payload Reduction</text>
-  <text x="32" y="62" fill="#8b949e" font-size="12.5">Measured byte size compared against verbose JSON MCP responses</text>
+  <line x1="36" y1="96" x2="884" y2="96" stroke="#27272a" stroke-width="1"/>
 
-  <!-- Legend -->
-  <rect x="615" y="26" width="12" height="12" rx="3" fill="#484f58"/>
-  <text x="633" y="36" fill="#8b949e" font-size="11.5">Verbose JSON</text>
-  <rect x="725" y="26" width="12" height="12" rx="3" fill="url(#barSave)"/>
-  <text x="743" y="36" fill="#34d399" font-size="11.5" font-weight="600">fastfs compact</text>
+  <!-- LEFT PANEL: Proportional compression diagram for tools/list -->
+  <g transform="translate(36, 118)">
+    <text x="0" y="12" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.2">TOOLS/LIST PAID EVERY TURN</text>
 
-  <!-- Row 1: tools/list schema (6142 -> 1404, -77%) -->
-  <text x="220" y="108" fill="#e6edf3" font-size="13" text-anchor="end">tools/list schema</text>
-  <rect x="236" y="92" width="460" height="12" rx="4" fill="#484f58"/>
-  <text x="704" y="102" fill="#8b949e" font-size="11">6,142 B</text>
-  <rect x="236" y="108" width="105.1" height="12" rx="4" fill="url(#barSave)"/>
-  <text x="349" y="118" fill="#34d399" font-size="11.5" font-weight="700">1,404 B  (−77%)</text>
+    <!-- Before block (6,142 B -> 340 x 96) -->
+    <rect x="0" y="28" width="340" height="96" fill="#18181b" stroke="#3f3f46" stroke-width="1"/>
+    <!-- Subtle inner stripe grid representing 12 verbose tool schemas -->
+    <g stroke="#27272a" stroke-width="1">
+      <line x1="56" y1="28" x2="56" y2="124"/>
+      <line x1="113" y1="28" x2="113" y2="124"/>
+      <line x1="170" y1="28" x2="170" y2="124"/>
+      <line x1="226" y1="28" x2="226" y2="124"/>
+      <line x1="283" y1="28" x2="283" y2="124"/>
+      <line x1="0" y1="76" x2="340" y2="76"/>
+    </g>
+    <text x="14" y="54" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">BEFORE • 12 JSON TOOLS</text>
+    <text x="14" y="106" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700">6,142 B</text>
+    <text x="108" y="106" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">~1,535 tok / turn</text>
 
-  <!-- Row 2: search "let " 100 hits (9834 -> 5255, -47%) -->
-  <text x="220" y="160" fill="#e6edf3" font-size="13" text-anchor="end">search "let " (100 hits)</text>
-  <rect x="236" y="144" width="460" height="12" rx="4" fill="#484f58"/>
-  <text x="704" y="154" fill="#8b949e" font-size="11">9,834 B</text>
-  <rect x="236" y="160" width="245.8" height="12" rx="4" fill="url(#barSave)"/>
-  <text x="490" y="170" fill="#34d399" font-size="11.5" font-weight="700">5,255 B  (−47%)</text>
+    <!-- Compression guide lines -->
+    <line x1="0" y1="124" x2="0" y2="146" stroke="#10b981" stroke-width="1" stroke-dasharray="2,3"/>
+    <line x1="340" y1="124" x2="78" y2="146" stroke="#10b981" stroke-width="1" stroke-dasharray="2,3"/>
 
-  <!-- Row 3: find list (724 -> 232, -68%) -->
-  <text x="220" y="212" fill="#e6edf3" font-size="13" text-anchor="end">find list directory</text>
-  <rect x="236" y="196" width="460" height="12" rx="4" fill="#484f58"/>
-  <text x="704" y="206" fill="#8b949e" font-size="11">724 B</text>
-  <rect x="236" y="212" width="147.4" height="12" rx="4" fill="url(#barSave)"/>
-  <text x="392" y="222" fill="#34d399" font-size="11.5" font-weight="700">232 B  (−68%)</text>
+    <!-- After block (1,404 B -> 22.86% area = 78 x 96 same height!) -->
+    <rect x="0" y="146" width="78" height="44" fill="#10b981"/>
+    <text x="10" y="172" fill="#052e16" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="800">−77%</text>
 
-  <!-- Row 4: search "fn " files-only mode (est ~9834 -> 90, -99%) -->
-  <text x="220" y="264" fill="#e6edf3" font-size="13" text-anchor="end">find m:"f" / m:"c"</text>
-  <rect x="236" y="248" width="460" height="12" rx="4" fill="#484f58"/>
-  <text x="704" y="258" fill="#8b949e" font-size="11">Raw hits</text>
-  <rect x="236" y="264" width="6" height="12" rx="3" fill="url(#barSave)"/>
-  <text x="250" y="274" fill="#34d399" font-size="11.5" font-weight="700">90 B / 110 B  (−98–99%)</text>
+    <text x="94" y="164" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700">1,404 B</text>
+    <text x="176" y="164" fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">~351 tok</text>
+    <text x="94" y="182" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">5 tools: read · write · edit · find · op</text>
+  </g>
+
+  <!-- Vertical divider -->
+  <line x1="422" y1="114" x2="422" y2="306" stroke="#27272a" stroke-width="1"/>
+
+  <!-- RIGHT PANEL: Response size table -->
+  <g transform="translate(454, 118)">
+    <text x="0" y="12" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.2">OUTPUT PAYLOADS (PLAIN TEXT VS JSON)</text>
+
+    <!-- Header -->
+    <text x="0" y="38" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">CALL</text>
+    <text x="235" y="38" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" text-anchor="end">BEFORE</text>
+    <text x="320" y="38" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" text-anchor="end">AFTER</text>
+    <text x="430" y="38" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" text-anchor="end">SAVED</text>
+    <line x1="0" y1="46" x2="430" y2="46" stroke="#27272a" stroke-width="1"/>
+
+    <!-- Row 1 -->
+    <text x="0" y="72" fill="#f4f4f5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">find list directory</text>
+    <text x="235" y="72" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" text-anchor="end">724 B</text>
+    <text x="320" y="72" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" text-anchor="end">232 B</text>
+    <text x="430" y="72" fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" text-anchor="end">−68%</text>
+    <rect x="0" y="80" width="430" height="2" fill="#18181b"/>
+    <rect x="0" y="80" width="292" height="2" fill="#10b981"/>
+
+    <!-- Row 2 -->
+    <text x="0" y="108" fill="#f4f4f5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">search "let " (100 hits)</text>
+    <text x="235" y="108" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" text-anchor="end">9,834 B</text>
+    <text x="320" y="108" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" text-anchor="end">5,255 B</text>
+    <text x="430" y="108" fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" text-anchor="end">−47%</text>
+    <rect x="0" y="116" width="430" height="2" fill="#18181b"/>
+    <rect x="0" y="116" width="202" height="2" fill="#10b981"/>
+
+    <!-- Row 3 -->
+    <text x="0" y="144" fill="#f4f4f5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">search "fn " (m:"f")</text>
+    <text x="235" y="144" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" text-anchor="end">raw hits</text>
+    <text x="320" y="144" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" text-anchor="end">90 B</text>
+    <text x="430" y="144" fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" text-anchor="end">−99%</text>
+    <rect x="0" y="152" width="430" height="2" fill="#18181b"/>
+    <rect x="0" y="152" width="425" height="2" fill="#10b981"/>
+
+    <!-- Row 4 -->
+    <text x="0" y="180" fill="#f4f4f5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">read outline (src/main.rs)</text>
+    <text x="235" y="180" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" text-anchor="end">full file</text>
+    <text x="320" y="180" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" text-anchor="end">644 B</text>
+    <text x="430" y="180" fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" text-anchor="end">OL</text>
+    <rect x="0" y="188" width="430" height="2" fill="#18181b"/>
+    <rect x="0" y="188" width="380" height="2" fill="#10b981"/>
+  </g>
 
   <!-- Footer -->
-  <text x="32" y="302" fill="#6e7681" font-size="11">Each row scaled to its own verbose baseline • op:"stats" adds 0 B on normal tool calls</text>
+  <line x1="36" y1="316" x2="884" y2="316" stroke="#27272a" stroke-width="1"/>
+  <text x="36" y="332" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">OP:"STATS" TRACKS SESSION SAVINGS ON DEMAND  •  OMITS "isError": false ON SUCCESS</text>
+  <text x="884" y="332" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" text-anchor="end">NO JSON DOUBLE-ESCAPING</text>
 </svg>
