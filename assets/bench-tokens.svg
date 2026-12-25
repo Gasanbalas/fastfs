@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 320" width="860" height="320" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="barSave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="860" height="320" rx="14" fill="url(#bg2)" stroke="#30363d" stroke-width="1"/>
+  <rect x="0" y="0" width="860" height="4" rx="2" fill="url(#barSave)"/>
+
+  <!-- Header -->
+  <text x="32" y="40" fill="#f0f6fc" font-size="20" font-weight="700">fastfs Token &amp; Payload Reduction</text>
+  <text x="32" y="62" fill="#8b949e" font-size="12.5">Measured byte size compared against verbose JSON MCP responses</text>
+
+  <!-- Legend -->
+  <rect x="615" y="26" width="12" height="12" rx="3" fill="#484f58"/>
+  <text x="633" y="36" fill="#8b949e" font-size="11.5">Verbose JSON</text>
+  <rect x="725" y="26" width="12" height="12" rx="3" fill="url(#barSave)"/>
+  <text x="743" y="36" fill="#34d399" font-size="11.5" font-weight="600">fastfs compact</text>
+
+  <!-- Row 1: tools/list schema (6142 -> 1404, -77%) -->
+  <text x="220" y="108" fill="#e6edf3" font-size="13" text-anchor="end">tools/list schema</text>
+  <rect x="236" y="92" width="460" height="12" rx="4" fill="#484f58"/>
+  <text x="704" y="102" fill="#8b949e" font-size="11">6,142 B</text>
+  <rect x="236" y="108" width="105.1" height="12" rx="4" fill="url(#barSave)"/>
+  <text x="349" y="118" fill="#34d399" font-size="11.5" font-weight="700">1,404 B  (−77%)</text>
+
+  <!-- Row 2: search "let " 100 hits (9834 -> 5255, -47%) -->
+  <text x="220" y="160" fill="#e6edf3" font-size="13" text-anchor="end">search "let " (100 hits)</text>
+  <rect x="236" y="144" width="460" height="12" rx="4" fill="#484f58"/>
+  <text x="704" y="154" fill="#8b949e" font-size="11">9,834 B</text>
+  <rect x="236" y="160" width="245.8" height="12" rx="4" fill="url(#barSave)"/>
+  <text x="490" y="170" fill="#34d399" font-size="11.5" font-weight="700">5,255 B  (−47%)</text>
+
+  <!-- Row 3: find list (724 -> 232, -68%) -->
+  <text x="220" y="212" fill="#e6edf3" font-size="13" text-anchor="end">find list directory</text>
+  <rect x="236" y="196" width="460" height="12" rx="4" fill="#484f58"/>
+  <text x="704" y="206" fill="#8b949e" font-size="11">724 B</text>
+  <rect x="236" y="212" width="147.4" height="12" rx="4" fill="url(#barSave)"/>
+  <text x="392" y="222" fill="#34d399" font-size="11.5" font-weight="700">232 B  (−68%)</text>
+
+  <!-- Row 4: search "fn " files-only mode (est ~9834 -> 90, -99%) -->
+  <text x="220" y="264" fill="#e6edf3" font-size="13" text-anchor="end">find m:"f" / m:"c"</text>
+  <rect x="236" y="248" width="460" height="12" rx="4" fill="#484f58"/>
+  <text x="704" y="258" fill="#8b949e" font-size="11">Raw hits</text>
+  <rect x="236" y="264" width="6" height="12" rx="3" fill="url(#barSave)"/>
+  <text x="250" y="274" fill="#34d399" font-size="11.5" font-weight="700">90 B / 110 B  (−98–99%)</text>
+
+  <!-- Footer -->
+  <text x="32" y="302" fill="#6e7681" font-size="11">Each row scaled to its own verbose baseline • op:"stats" adds 0 B on normal tool calls</text>
+</svg>
