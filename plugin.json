@@ -1,0 +1,17 @@
+{
+  "name": "fastfs",
+  "displayName": "FastFS",
+  "version": "0.1.0",
+  "description": "Zero-dependency Rust stdio MCP server and CLI for fast, low-token, batched file operations.",
+  "skills": [
+    "skills/fastfs"
+  ],
+  "keywords": [
+    "mcp",
+    "filesystem",
+    "rust",
+    "batch",
+    "tokens"
+  ],
+  "license": "MIT"
+}

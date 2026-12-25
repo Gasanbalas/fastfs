@@ -1,0 +1,12 @@
+[package]
+name = "fastfs"
+version = "0.1.0"
+edition = "2024"
+description = "Ultra-low-latency Rust MCP server & CLI for batched AI file operations"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true
