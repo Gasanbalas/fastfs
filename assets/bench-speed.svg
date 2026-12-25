@@ -1,77 +1,102 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" width="880" height="430">
-  <rect width="880" height="430" rx="18" fill="#ffffff"/>
-  <rect x="0.75" y="0.75" width="878.5" height="428.5" rx="17.25" fill="none" stroke="#e5e7eb" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 468" width="880" height="468" font-family="Roboto, ui-sans-serif, system-ui, -apple-system, sans-serif">
+  <!-- M3 Surface Container Low (warm terracotta seed palette) -->
+  <rect width="880" height="468" rx="28" fill="#FDF6F2"/>
+  <rect x="0.5" y="0.5" width="879" height="467" rx="27.5" fill="none" stroke="#E8D8D1" stroke-width="1"/>
 
-  <!-- Top accent stripe -->
-  <rect x="32" y="32" width="36" height="4" rx="2" fill="#e8531b"/>
-  <text x="80" y="39" fill="#e8531b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.5">FASTFS BENCHMARK</text>
-  <text x="32" y="76" fill="#111827" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.6">Same 200 files. Fraction of the wait.</text>
-  <text x="32" y="100" fill="#6b7280" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14">325.3 KiB corpus · persistent Rust stdio MCP vs basic shell &amp; runtime tools</text>
+  <!-- M3 Assist Chip -->
+  <rect x="36" y="32" width="166" height="32" rx="16" fill="#FFDBD0"/>
+  <circle cx="54" cy="48" r="5" fill="#A83814"/>
+  <text x="67" y="52.5" fill="#3A0B00" font-size="12" font-weight="600" letter-spacing="0.4">fastfs · Rust MCP</text>
 
-  <!-- Right stat callout -->
-  <rect x="708" y="30" width="140" height="68" rx="12" fill="#fff3ee"/>
-  <text x="778" y="66" fill="#e8531b" font-family="ui-sans-serif, system-ui, sans-serif" font-size="30" font-weight="900" text-anchor="middle" letter-spacing="-1">106×</text>
-  <text x="778" y="85" fill="#9a3412" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">faster reads</text>
+  <!-- Headline -->
+  <text x="36" y="102" fill="#231917" font-size="30" font-weight="700" letter-spacing="-0.5">Same 200 files. Fraction of the wait.</text>
+  <text x="36" y="126" fill="#53433E" font-size="14" font-weight="400">325.3 KiB corpus · persistent stdio MCP vs basic shell &amp; runtime tools</text>
+
+  <!-- M3 Hero Tonal Card (Primary Container) -->
+  <rect x="692" y="32" width="152" height="96" rx="24" fill="#A83814"/>
+  <text x="768" y="80" fill="#FFFFFF" font-size="38" font-weight="800" text-anchor="middle" letter-spacing="-1">106×</text>
+  <text x="768" y="104" fill="#FFDBD0" font-size="12.5" font-weight="500" text-anchor="middle" letter-spacing="0.2">faster reads</text>
+
+  <!-- M3 Surface Container holding the linear progress indicators -->
+  <rect x="36" y="152" width="808" height="236" rx="24" fill="#F4EAE4"/>
 
   <!-- Legend -->
-  <g font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600">
-    <rect x="32" y="126" width="12" height="12" rx="3" fill="#e5e7eb"/>
-    <text x="50" y="136" fill="#6b7280">Basic tool (100% baseline)</text>
-    <rect x="230" y="126" width="12" height="12" rx="3" fill="#e8531b"/>
-    <text x="248" y="136" fill="#111827">fastfs (Rust MCP)</text>
+  <g font-size="12" font-weight="500">
+    <rect x="60" y="176" width="18" height="8" rx="4" fill="#DECFC7"/>
+    <text x="86" y="184" fill="#53433E">Basic tool (100% baseline)</text>
+    <rect x="268" y="176" width="18" height="8" rx="4" fill="#A83814"/>
+    <text x="294" y="184" fill="#231917">fastfs (Rust MCP)</text>
   </g>
 
-  <!-- Row 1: Read 200 files (451.79 -> 4.26 ms) -->
-  <g transform="translate(32, 158)">
-    <text x="0" y="18" fill="#111827" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="700">Read 200 files</text>
-    <text x="0" y="36" fill="#6b7280" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">vs 200× cat</text>
-    <rect x="195" y="4" width="510" height="14" rx="7" fill="#e5e7eb"/>
-    <text x="716" y="15" fill="#6b7280" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">451.8 ms</text>
-    <rect x="195" y="24" width="10" height="14" rx="7" fill="#e8531b"/>
-    <text x="214" y="35" fill="#e8531b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700">4.26 ms</text>
-    <text x="816" y="27" fill="#111827" font-family="ui-sans-serif, system-ui, sans-serif" font-size="19" font-weight="800" text-anchor="end">106×</text>
+  <!-- Row 1: Read 200 files -->
+  <g transform="translate(60, 206)">
+    <text x="0" y="14" fill="#231917" font-size="14.5" font-weight="600">Read 200 files</text>
+    <text x="0" y="31" fill="#6F5B54" font-size="12">vs 200× cat</text>
+    <!-- M3 Linear Progress Track -->
+    <rect x="190" y="6" width="468" height="10" rx="5" fill="#DECFC7"/>
+    <rect x="190" y="6" width="12" height="10" rx="5" fill="#A83814"/>
+    <circle cx="653" cy="11" r="2.2" fill="#A83814" opacity="0.55"/>
+    <text x="190" y="32" fill="#A83814" font-size="12" font-weight="700">4.26 ms</text>
+    <text x="248" y="32" fill="#6F5B54" font-size="12">vs 451.8 ms</text>
+    <!-- M3 Tonal Badge -->
+    <rect x="688" y="2" width="72" height="28" rx="14" fill="#FFDBD0"/>
+    <text x="724" y="20.5" fill="#3A0B00" font-size="13.5" font-weight="700" text-anchor="middle">106×</text>
   </g>
 
-  <!-- Row 2: Write 200 files (880.67 -> 13.51 ms) -->
-  <g transform="translate(32, 212)">
-    <text x="0" y="18" fill="#111827" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="700">Write 200 files</text>
-    <text x="0" y="36" fill="#6b7280" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">vs 200× sh cat &gt;</text>
-    <rect x="195" y="4" width="510" height="14" rx="7" fill="#e5e7eb"/>
-    <text x="716" y="15" fill="#6b7280" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">880.7 ms</text>
-    <rect x="195" y="24" width="14" height="14" rx="7" fill="#e8531b"/>
-    <text x="218" y="35" fill="#e8531b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700">13.5 ms</text>
-    <text x="816" y="27" fill="#111827" font-family="ui-sans-serif, system-ui, sans-serif" font-size="19" font-weight="800" text-anchor="end">65×</text>
+  <!-- Row 2: Write 200 files -->
+  <g transform="translate(60, 252)">
+    <text x="0" y="14" fill="#231917" font-size="14.5" font-weight="600">Write 200 files</text>
+    <text x="0" y="31" fill="#6F5B54" font-size="12">vs 200× sh cat &gt;</text>
+    <rect x="190" y="6" width="468" height="10" rx="5" fill="#DECFC7"/>
+    <rect x="190" y="6" width="16" height="10" rx="5" fill="#A83814"/>
+    <circle cx="653" cy="11" r="2.2" fill="#A83814" opacity="0.55"/>
+    <text x="190" y="32" fill="#A83814" font-size="12" font-weight="700">13.5 ms</text>
+    <text x="248" y="32" fill="#6F5B54" font-size="12">vs 880.7 ms</text>
+    <rect x="688" y="2" width="72" height="28" rx="14" fill="#FFDBD0"/>
+    <text x="724" y="20.5" fill="#3A0B00" font-size="13.5" font-weight="700" text-anchor="middle">65×</text>
   </g>
 
-  <!-- Row 3: Slice L1-20 of 20 MiB (22.55 -> 0.14 ms) -->
-  <g transform="translate(32, 266)">
-    <text x="0" y="18" fill="#111827" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="700">Slice L1–20 (20 MiB)</text>
-    <text x="0" y="36" fill="#6b7280" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">vs full-file read</text>
-    <rect x="195" y="4" width="510" height="14" rx="7" fill="#e5e7eb"/>
-    <text x="716" y="15" fill="#6b7280" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">22.55 ms</text>
-    <rect x="195" y="24" width="10" height="14" rx="7" fill="#e8531b"/>
-    <text x="214" y="35" fill="#e8531b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700">0.14 ms</text>
-    <text x="816" y="27" fill="#111827" font-family="ui-sans-serif, system-ui, sans-serif" font-size="19" font-weight="800" text-anchor="end">166×</text>
+  <!-- Row 3: Slice L1-20 -->
+  <g transform="translate(60, 298)">
+    <text x="0" y="14" fill="#231917" font-size="14.5" font-weight="600">Slice L1–20 (20 MiB)</text>
+    <text x="0" y="31" fill="#6F5B54" font-size="12">vs full-file read</text>
+    <rect x="190" y="6" width="468" height="10" rx="5" fill="#DECFC7"/>
+    <rect x="190" y="6" width="10" height="10" rx="5" fill="#A83814"/>
+    <circle cx="653" cy="11" r="2.2" fill="#A83814" opacity="0.55"/>
+    <text x="190" y="32" fill="#A83814" font-size="12" font-weight="700">0.14 ms</text>
+    <text x="248" y="32" fill="#6F5B54" font-size="12">vs 22.55 ms</text>
+    <rect x="688" y="2" width="72" height="28" rx="14" fill="#FFDBD0"/>
+    <text x="724" y="20.5" fill="#3A0B00" font-size="13.5" font-weight="700" text-anchor="middle">166×</text>
   </g>
 
-  <!-- Row 4: Edit 200 files (625.62 -> 68.17 ms) -->
-  <g transform="translate(32, 320)">
-    <text x="0" y="18" fill="#111827" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="700">Edit 200 files</text>
-    <text x="0" y="36" fill="#6b7280" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">vs 200× sed -i</text>
-    <rect x="195" y="4" width="510" height="14" rx="7" fill="#e5e7eb"/>
-    <text x="716" y="15" fill="#6b7280" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">625.6 ms</text>
-    <rect x="195" y="24" width="56" height="14" rx="7" fill="#e8531b"/>
-    <text x="260" y="35" fill="#e8531b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700">68.2 ms</text>
-    <text x="816" y="27" fill="#111827" font-family="ui-sans-serif, system-ui, sans-serif" font-size="19" font-weight="800" text-anchor="end">9.2×</text>
+  <!-- Row 4: Edit 200 files -->
+  <g transform="translate(60, 344)">
+    <text x="0" y="14" fill="#231917" font-size="14.5" font-weight="600">Edit 200 files</text>
+    <text x="0" y="31" fill="#6F5B54" font-size="12">vs 200× sed -i</text>
+    <rect x="190" y="6" width="468" height="10" rx="5" fill="#DECFC7"/>
+    <rect x="190" y="6" width="51" height="10" rx="5" fill="#A83814"/>
+    <circle cx="653" cy="11" r="2.2" fill="#A83814" opacity="0.55"/>
+    <text x="190" y="32" fill="#A83814" font-size="12" font-weight="700">68.2 ms</text>
+    <text x="248" y="32" fill="#6F5B54" font-size="12">vs 625.6 ms</text>
+    <rect x="688" y="2" width="72" height="28" rx="14" fill="#E9DBD2"/>
+    <text x="724" y="20.5" fill="#231917" font-size="13.5" font-weight="700" text-anchor="middle">9.2×</text>
   </g>
 
-  <!-- Bottom stat strip -->
-  <line x1="32" y1="380" x2="848" y2="380" stroke="#f3f4f6" stroke-width="1.5"/>
-  <g font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#4b5563">
-    <text x="32" y="405"><tspan font-weight="800" fill="#111827">562 KiB</tspan> binary</text>
-    <text x="165" y="405"><tspan font-weight="800" fill="#111827">0</tspan> external crates</text>
-    <text x="315" y="405"><tspan font-weight="800" fill="#111827">74.3 µs</tspan> MCP ping</text>
-    <text x="465" y="405"><tspan font-weight="800" fill="#111827">0.34 ms</tspan> list dir (8.4× find)</text>
-    <text x="665" y="405"><tspan font-weight="800" fill="#111827">1.16 ms</tspan> search (3.7× grep)</text>
+  <!-- Bottom M3 Pill Chips -->
+  <g font-size="12" font-weight="600" fill="#53433E">
+    <rect x="36" y="408" width="136" height="32" rx="16" fill="#F4EAE4"/>
+    <text x="104" y="428.5" text-anchor="middle">562 KiB binary</text>
+
+    <rect x="184" y="408" width="136" height="32" rx="16" fill="#F4EAE4"/>
+    <text x="252" y="428.5" text-anchor="middle">0 external crates</text>
+
+    <rect x="332" y="408" width="144" height="32" rx="16" fill="#F4EAE4"/>
+    <text x="404" y="428.5" text-anchor="middle">74.3 µs MCP ping</text>
+
+    <rect x="488" y="408" width="168" height="32" rx="16" fill="#F4EAE4"/>
+    <text x="572" y="428.5" text-anchor="middle">0.34 ms list (8.4× find)</text>
+
+    <rect x="668" y="408" width="176" height="32" rx="16" fill="#F4EAE4"/>
+    <text x="756" y="428.5" text-anchor="middle">1.16 ms search (3.7× grep)</text>
   </g>
 </svg>
