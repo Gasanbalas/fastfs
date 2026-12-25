@@ -1,55 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340" font-family="Roboto, ui-sans-serif, system-ui, -apple-system, sans-serif">
-  <!-- M3 Surface Container Low (sage green seed palette) -->
-  <rect width="880" height="340" rx="28" fill="#F3F9F5"/>
-  <rect x="0.5" y="0.5" width="879" height="339" rx="27.5" fill="none" stroke="#CFE3D7" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" width="860" height="360" font-family="Roboto, ui-sans-serif, system-ui, -apple-system, sans-serif">
+  <!-- M3 Surface (sage neutral) -->
+  <rect width="860" height="360" rx="28" fill="#F3F9F5"/>
 
-  <!-- M3 Assist Chip -->
-  <rect x="36" y="32" width="168" height="32" rx="16" fill="#C4EEDB"/>
-  <circle cx="54" cy="48" r="5" fill="#146C51"/>
-  <text x="67" y="52.5" fill="#002116" font-size="12" font-weight="600" letter-spacing="0.4">Token Efficiency</text>
+  <!-- Header -->
+  <text x="40" y="54" fill="#171D1A" font-size="28" font-weight="700" letter-spacing="-0.4">How many tokens does fastfs save?</text>
+  <text x="40" y="80" fill="#46544D" font-size="14">Shorter bar = smaller size sent to the AI (cheaper and faster every turn)</text>
 
-  <!-- Headline -->
-  <text x="36" y="102" fill="#171D1A" font-size="30" font-weight="700" letter-spacing="-0.5">Cut tool bloat by 47–99%.</text>
-
-  <!-- Right subtle note pill -->
-  <rect x="646" y="42" width="198" height="32" rx="16" fill="#E3EFE8"/>
-  <text x="745" y="62.5" fill="#3C4942" font-size="12" font-weight="500" text-anchor="middle">0 B overhead on normal calls</text>
-
-  <!-- 3 M3 Tonal Cards -->
-  <!-- Card 1: tools/list schema -->
-  <g transform="translate(36, 128)">
-    <rect width="256" height="176" rx="24" fill="#E7F1EB"/>
-    <text x="24" y="34" fill="#3C4942" font-size="12" font-weight="600" letter-spacing="0.5">TOOLS/LIST SCHEMA</text>
-    <text x="24" y="84" fill="#146C51" font-size="44" font-weight="800" letter-spacing="-1.5">−77%</text>
-    <text x="24" y="110" fill="#171D1A" font-size="13.5" font-weight="500">6,142 B → <tspan font-weight="700">1,404 B</tspan></text>
-    <!-- M3 Progress Track -->
-    <rect x="24" y="128" width="208" height="8" rx="4" fill="#C9DCD1"/>
-    <rect x="24" y="128" width="48" height="8" rx="4" fill="#146C51"/>
-    <circle cx="228" cy="132" r="2" fill="#146C51" opacity="0.55"/>
-    <text x="24" y="156" fill="#516158" font-size="12">~351 tok/turn · 5 unified tools</text>
+  <!-- Simple legend -->
+  <g font-size="13" font-weight="500">
+    <rect x="40" y="102" width="16" height="16" rx="4" fill="#C4D7CC"/>
+    <text x="64" y="115" fill="#46544D">Before (verbose JSON)</text>
+    <rect x="242" y="102" width="16" height="16" rx="4" fill="#146C51"/>
+    <text x="266" y="115" fill="#171D1A">fastfs (compact text)</text>
   </g>
 
-  <!-- Card 2: Dir list & search -->
-  <g transform="translate(312, 128)">
-    <rect width="256" height="176" rx="24" fill="#E7F1EB"/>
-    <text x="24" y="34" fill="#3C4942" font-size="12" font-weight="600" letter-spacing="0.5">DIR LIST &amp; SEARCH</text>
-    <text x="24" y="84" fill="#146C51" font-size="44" font-weight="800" letter-spacing="-1.5">−68%</text>
-    <text x="24" y="110" fill="#171D1A" font-size="13.5" font-weight="500">724 B → <tspan font-weight="700">232 B</tspan></text>
-    <rect x="24" y="128" width="208" height="8" rx="4" fill="#C9DCD1"/>
-    <rect x="24" y="128" width="67" height="8" rx="4" fill="#146C51"/>
-    <circle cx="228" cy="132" r="2" fill="#146C51" opacity="0.55"/>
-    <text x="24" y="156" fill="#516158" font-size="12">Grouped search hits: −47% bytes</text>
+  <!-- Main M3 Tonal Container -->
+  <rect x="40" y="136" width="780" height="196" rx="24" fill="#E6F0EA"/>
+
+  <!-- Row 1: Tool list (6142 -> 1404 B, -77%) -->
+  <g transform="translate(68, 160)">
+    <text x="0" y="20" fill="#171D1A" font-size="15" font-weight="700">Tool list</text>
+    <text x="0" y="38" fill="#516158" font-size="12.5">sent every message</text>
+
+    <rect x="190" y="2" width="400" height="18" rx="9" fill="#C4D7CC"/>
+    <text x="600" y="16" fill="#46544D" font-size="13" font-weight="600">6,142 B</text>
+
+    <rect x="190" y="25" width="91" height="18" rx="9" fill="#146C51"/>
+    <text x="291" y="39" fill="#146C51" font-size="13.5" font-weight="700">1,404 B  (77% smaller)</text>
   </g>
 
-  <!-- Card 3: Accent filled Primary-like M3 Card -->
-  <g transform="translate(588, 128)">
-    <rect width="256" height="176" rx="24" fill="#146C51"/>
-    <text x="24" y="34" fill="#C4EEDB" font-size="12" font-weight="600" letter-spacing="0.5">COMPACT MODES</text>
-    <text x="24" y="84" fill="#FFFFFF" font-size="44" font-weight="800" letter-spacing="-1.5">−99%</text>
-    <text x="24" y="110" fill="#E7F8F0" font-size="13.5" font-weight="500">m:"f" <tspan font-weight="700">90 B</tspan> · m:"c" <tspan font-weight="700">110 B</tspan></text>
-    <rect x="24" y="128" width="208" height="8" rx="4" fill="#0C4A37"/>
-    <rect x="24" y="128" width="12" height="8" rx="4" fill="#9EE6C8"/>
-    <circle cx="228" cy="132" r="2" fill="#9EE6C8" opacity="0.8"/>
-    <text x="24" y="156" fill="#C4EEDB" font-size="12">ol outlines · on-demand op:"stats"</text>
+  <!-- Row 2: Folder listing (724 -> 232 B, -68%) -->
+  <g transform="translate(68, 218)">
+    <text x="0" y="20" fill="#171D1A" font-size="15" font-weight="700">List folder</text>
+    <text x="0" y="38" fill="#516158" font-size="12.5">project directory</text>
+
+    <rect x="190" y="2" width="400" height="18" rx="9" fill="#C4D7CC"/>
+    <text x="600" y="16" fill="#46544D" font-size="13" font-weight="600">724 B</text>
+
+    <rect x="190" y="25" width="128" height="18" rx="9" fill="#146C51"/>
+    <text x="328" y="39" fill="#146C51" font-size="13.5" font-weight="700">232 B  (68% smaller)</text>
+  </g>
+
+  <!-- Row 3: Search 100 hits (9834 -> 5255 B, -47%) -->
+  <g transform="translate(68, 276)">
+    <text x="0" y="20" fill="#171D1A" font-size="15" font-weight="700">Search results</text>
+    <text x="0" y="38" fill="#516158" font-size="12.5">100 matching lines</text>
+
+    <rect x="190" y="2" width="400" height="18" rx="9" fill="#C4D7CC"/>
+    <text x="600" y="16" fill="#46544D" font-size="13" font-weight="600">9,834 B</text>
+
+    <rect x="190" y="25" width="214" height="18" rx="9" fill="#146C51"/>
+    <text x="414" y="39" fill="#146C51" font-size="13.5" font-weight="700">5,255 B  (47% smaller)</text>
   </g>
 </svg>
